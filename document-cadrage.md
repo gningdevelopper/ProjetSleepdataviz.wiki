@@ -15,24 +15,7 @@ Calendriers à trouver:
 - Jours fériés
 
 
-
-# Identifier les travaux important liés au projet
-
-- Nettoyer le CSV pour ne préserver que les données utiles
-- Trouver les calendriers nécessaires
-
-# Proposer les premières pistes de conception
-
-Scan à saisir plus tard
-
-# Choix techniques
-
-- D3 (bien sûr)
-- Visual Studio Code avec l'extension Live Serveur pour développer
-- git pour la gestion de version
-- Discord pour communiquer à distance
-
-# Représentations souhaitées:
+## Représentations souhaitées:
 
 - Diagramme de cercles concentriques avec un style proche de celui d'une horloge où chaque cercle représente le temps moyens de sommeil agrégé sur une période paramétrable (semaine, mois, trimestre, année...)
 
@@ -43,5 +26,25 @@ Scan à saisir plus tard
 - L'histogramme du temps moyens de sommeil pré covid et pendant la covid
 - L'influence de certains événements du calendrier sur les heures de coucher et de réveil
 
-# Aperçu des visulations souhaitées faites à la main
-TODO
+
+# Identifier les travaux important liés au projet
+
+- Nettoyer le CSV pour ne préserver que les données utiles
+- Trouver les calendriers nécessaires
+
+# Proposer les premières pistes de conception
+
+
+[Scan de notre 1ère conception](https://github.com/gningdevelopper/ProjetSleepdataviz/blob/main/Scan%201er%20Concept%20DataViz.png)
+
+Ce sont 2 visualisation différentes, avec leurs options associés. Celle d'en-haut est une horloge 24h représentant les durées de sommeils moyennes avec les heures d'endormissement et de réveil moyennes, inspirée de [cet infographic](https://infographic.tv/data-visualization-oc-my-sleep-in-2018-working-towards-fixing-the-bad-patterns/) de l'utilisateur _noel. Les options sont des filtres, par exemple la période, qui vont affecter la quantité de données affichés.
+
+La deuxième visualisation est une courbe d'évolution représentant la période dans son ensemble, associé à une frise chronologique sur laquelle on peut voir des périodes choisies (vacances, confinements,...). Passer la souris sur une période mettra en valeur cette période sur la courbe d'évolution par une aire colorée.
+
+
+# Choix techniques
+
+- D3 (bien sûr)
+- Visual Studio Code avec l'extension Live Serveur pour développer
+- git pour la gestion de version
+- Discord pour communiquer à distance
