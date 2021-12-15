@@ -36,6 +36,7 @@ Calendriers à trouver:
 
 
 [Scan de notre 1ère conception](https://github.com/gningdevelopper/ProjetSleepdataviz/blob/main/Scan%201er%20Concept%20DataViz.png)
+<img src="https://github.com/gningdevelopper/ProjetSleepdataviz/blob/main/Scan%201er%20Concept%20DataViz.png" />
 
 Ce sont 2 visualisation différentes, avec leurs options associés. Celle d'en-haut est une horloge 24h représentant les durées de sommeils moyennes avec les heures d'endormissement et de réveil moyennes, inspirée de [cet infographic](https://infographic.tv/data-visualization-oc-my-sleep-in-2018-working-towards-fixing-the-bad-patterns/) de l'utilisateur _noel. Les options sont des filtres, par exemple la période, qui vont affecter la quantité de données affichés.
 
