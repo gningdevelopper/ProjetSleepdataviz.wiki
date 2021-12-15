@@ -42,3 +42,6 @@ Scan à saisir plus tard
 - L'évolution de la qualité du sommeil dans le temps avec possibilité d'ajouter des timelines représentant des périodes de l'année (vacances, congés noël, confinement, covid, ...) dont le survol à la souris aura un effet sur l'affichage de la courbe
 - L'histogramme du temps moyens de sommeil pré covid et pendant la covid
 - L'influence de certains événements du calendrier sur les heures de coucher et de réveil
+
+# Aperçu des visulations souhaitées faites à la main
+TODO
