@@ -34,7 +34,6 @@ Calendriers à trouver:
 
 # Proposer les premières pistes de conception
 
-
 [Scan de notre 1ère conception](https://github.com/gningdevelopper/ProjetSleepdataviz/blob/main/Scan%201er%20Concept%20DataViz.png)
 <img src="https://github.com/gningdevelopper/ProjetSleepdataviz/blob/main/Scan%201er%20Concept%20DataViz.png" />
 
@@ -42,6 +41,8 @@ Ce sont 2 visualisation différentes, avec leurs options associés. Celle d'en-h
 
 La deuxième visualisation est une courbe d'évolution représentant la période dans son ensemble, associé à une frise chronologique sur laquelle on peut voir des périodes choisies (vacances, confinements,...). Passer la souris sur une période mettra en valeur cette période sur la courbe d'évolution par une aire colorée.
 
+# Filtres envisagés:
+- 
 
 # Choix techniques
 
@@ -49,3 +50,4 @@ La deuxième visualisation est une courbe d'évolution représentant la période
 - Visual Studio Code avec l'extension Live Serveur pour développer
 - git pour la gestion de version
 - Discord pour communiquer à distance
+
