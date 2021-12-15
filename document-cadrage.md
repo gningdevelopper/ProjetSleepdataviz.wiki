@@ -28,6 +28,17 @@ Scan à saisir plus tard
 # Choix techniques
 
 - D3 (bien sûr)
-- Visual Studio Code avec l'extension Live Serveur pour déveolper
+- Visual Studio Code avec l'extension Live Serveur pour développer
 - git pour la gestion de version
 - Discord pour communiquer à distance
+
+# Représentations souhaitées:
+
+- Diagramme de cercles concentriques avec un style proche de celui d'une horloge où chaque cercle représente le temps moyens de sommeil agrégé sur une période paramétrable (semaine, mois, trimestre, année...)
+
+- Le déficit de sommeil l'individu qui fait l'objet de l'étude
+- Le calcul du déficit de sommeil d'un individu 
+- La régularité du sommeil avec des filtres par semaines, week-end, ...
+- L'évolution de la qualité du sommeil dans le temps avec possibilité d'ajouter des timelines représentant des périodes de l'année (vacances, congés noël, confinement, covid, ...) dont le survol à la souris aura un effet sur l'affichage de la courbe
+- L'histogramme du temps moyens de sommeil pré covid et pendant la covid
+- L'influence de certains événements du calendrier sur les heures de coucher et de réveil
