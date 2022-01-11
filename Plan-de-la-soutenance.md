@@ -28,6 +28,8 @@ Puisque nos données viennent d'un seul individu, on a souhaité présenter une 
 
 On a été inspirés par une visualisation par l'utilisateur "_noel" [sur infographic.tv](https://infographic.tv/data-visualization-oc-my-sleep-in-2018-working-towards-fixing-the-bad-patterns/) pour présenter les durées moyennes sur une succession de périodes sous la forme d'une horloge 24h, et on a souhaité y ajouter de l'interactivité pour pouvoir filtrer sur différentes catégories de sommeil, choisir la période voulue, etc.
 
+En particulier, cette visualsation cherche à contextualiser l'information sur une forme qui ressemble à une autre information (celle de l'heure): présenter une zone de l'horloge permet à celui qui le regarde de faire une corresspondance plus facile entre les données de durée affichées et l'écoulement du temps, ce qui renforce le lien entre les données et l'information qu'elles contiennent.
+
 ## Limites
 
 La présentation "horloge 24h" donne une vue biaisé des durées au fur et à mesure qu'on augmente le nombre d'arcs, parce que l'aire de la zone augmente même si la durée ne le fait pas.
